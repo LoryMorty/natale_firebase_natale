@@ -1,0 +1,21 @@
+<h2>Registrazione</h2>
+
+<form (ngSubmit)="register()">
+  <input
+    type="email"
+    placeholder="Email"
+    [(ngModel)]="email"
+    name="email"
+    required
+  >
+
+  <input
+    type="password"
+    placeholder="Password"
+    [(ngModel)]="password"
+    name="password"
+    required
+  >
+
+  <button type="submit">Registrati</button>
+</form>
